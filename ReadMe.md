@@ -1,34 +1,27 @@
-# Olá, eu sou o Leandro Silva! 👋
+# Leandro Silva
 
-### Desenvolvedor Fullstack Software
+### Analista de Segurança da Informação · Blue Team
+Inatel · Santa Rita do Sapucaí, MG
 
-Estudante de Análise e Desenvolvimento de Sistemas, apaixonado por criar soluções inovadoras e eficientes. Minha jornada no desenvolvimento de software é impulsionada pela curiosidade e pela busca constante por conhecimento em novas tecnologias.
+Defesa, conformidade e automação.
+Formado em Direito, aplico LGPD e governança ao dia a dia técnico.
 
----
+## Foco
+- Segurança em Microsoft 365: Entra ID, Defender, Purview
+- Proteção de endpoints e hardening de Windows
+- Auditoria e homologação de software
+- LGPD e conformidade
+- Automação em PowerShell
 
-### Minhas Habilidades 🛠️
+## Stack
+**Segurança:** Entra ID · Microsoft Defender · Purview · Bitdefender
+**Scripts:** PowerShell · Python
+**Dev:** JavaScript · TypeScript · React · Node.js · SQL
+**Lab:** Hyper-V · Kali Linux · TrueNAS
 
-**Linguagens:** Python, JavaScript, TypeScript, Java, SQL, C++, C#
-
-**Frameworks/Bibliotecas:** React, Node.js, Spring Boot, Express.js, Angular
-
-**Bancos de Dados:** SQLite, PostgreSQL, MySQL, MongoDB
-
-**Ferramentas:** Git, Docker, VS Code
-
----
-
-### O que eu faço 🚀
-
-Tenho experiência em desenvolver aplicações completas, do frontend ao backend, e estou sempre buscando aprender e aplicar as melhores práticas de desenvolvimento. Meu foco está em construir produtos que sejam não apenas funcionais, mas também escaláveis e com uma ótima experiência de usuário.
-
----
-
-### Projetos Destacados ✨
-
-* **Juris Payment**: Juris Payment é um sistema de gerenciamento de pagamentos para desktop, projetado para simplificar o controle financeiro de clientes e processos, especialmente útil para profissionais autônomos e pequenos escritórios.
-* **Gestoque - Gestão de Estoque e Orçamento**: Um sistema completo e moderno para gerenciamento de estoque e orçamento, desenvolvido com React, TypeScript e Tailwind CSS.
-* **Furia Fans**: O Furia Fans é um aplicativo desenvolvido para engajar e conhecer melhor a comunidade de fãs da equipe Furia. O objetivo é coletar dados sobre o conhecimento e o engajamento dos fãs, oferecendo estatísticas personalizadas e comparativas.
+## Projetos em destaque
+- **homologacao-software**: automação de homologação e auditoria de endpoints
+- **Juris Payment / CPHA Control**: sistemas para o meio jurídico
 
 ---
 
